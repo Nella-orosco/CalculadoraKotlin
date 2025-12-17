@@ -1,0 +1,6 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+$dokka.location:org.example////PointingToDeclaration/-presentacion-calcu/org.example/index.html
+$dokka.location:org.example//main/#/PointingToDeclaration/-presentacion-calcu/org.example/main.html
+org.example
+
